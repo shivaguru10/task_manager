@@ -31,6 +31,8 @@ const todoSchema = new mongoose.Schema({
 const Todo = mongoose.model("Todo", todoSchema);
 
 // Auth routes (public)
+console.log("Auth routes loaded");
+
 app.use("/api/auth", authRoutes);
 
 // Protected Todo routes
