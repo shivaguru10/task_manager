@@ -11,11 +11,11 @@ const PORT = process.env.PORT || 8000;
 app.use(express.json());
 app.use(cors());
 
-const MONGODB_URI = process.env.MONGODB_URI || "mongodb://localhost:27017/todo-app";
+const MONGO_URI = process.env.MONGO_URI 
 
 // MongoDB connection
 mongoose
-  .connect(MONGODB_URI)
+  .connect(MONGO_URI)
   .then(() => console.log("Connected to MongoDB"))
   .catch((err) => console.error("MongoDB error:", err));
 
