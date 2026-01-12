@@ -11,8 +11,7 @@ const PORT = process.env.PORT || 8000;
 app.use(express.json());
 app.use(cors());
 
-const MONGO_URI = process.env.MONGO_URI 
-
+const MONGO_URI = process.env.MONGODB_URI || process.env.MONGO_URI;
 // MongoDB connection
 mongoose
   .connect(MONGO_URI)
@@ -31,7 +30,6 @@ const todoSchema = new mongoose.Schema({
 const Todo = mongoose.model("Todo", todoSchema);
 
 // Auth routes (public)
-console.log("Auth routes loaded");
 
 app.use("/api/auth", authRoutes);
 
