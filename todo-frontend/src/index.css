@@ -76,6 +76,7 @@ body {
   color: var(--text-primary);
   min-height: 100vh;
   overflow-x: hidden;
+  padding-bottom: 60px;
 }
 
 /* Custom Scrollbar */
@@ -1348,5 +1349,96 @@ input:checked {
 
   .auth-card {
     padding: 2rem 1.5rem;
+  }
+}
+
+/* ========== Footer Styles ========== */
+.app-footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 12px 20px;
+  background: var(--glass-surface);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-top: 1px solid var(--glass-border);
+  z-index: 100;
+}
+
+.footer-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.footer-text {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.heart-icon {
+  color: #ef4444;
+  animation: heartbeat 1.5s ease infinite;
+}
+
+@keyframes heartbeat {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.2);
+  }
+}
+
+.footer-link {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+  color: var(--neon-violet);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  padding: 4px 10px;
+  border-radius: 8px;
+  background: rgba(139, 92, 246, 0.1);
+}
+
+.footer-link:hover {
+  color: var(--neon-fuchsia);
+  background: rgba(139, 92, 246, 0.2);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(139, 92, 246, 0.3);
+}
+
+.github-icon {
+  font-size: 1rem;
+  transition: transform 0.3s ease;
+}
+
+.footer-link:hover .github-icon {
+  transform: rotate(360deg);
+}
+
+.developer-name {
+  background: linear-gradient(to right, var(--neon-violet), var(--neon-fuchsia));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@media (max-width: 480px) {
+  .footer-content {
+    font-size: 0.75rem;
+    flex-wrap: wrap;
+  }
+  
+  .footer-link {
+    padding: 3px 8px;
   }
 }

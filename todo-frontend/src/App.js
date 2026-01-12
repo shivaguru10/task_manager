@@ -6,6 +6,7 @@ import Login from './pages/Login';
 import Register from './pages/Register';
 import ParticlesBackground from './components/ParticlesBackground';
 import Navbar from './components/Navbar';
+import Footer from './components/Footer';
 import { AuthProvider, useAuth } from './context/AuthContext';
 
 // Protected Route Component
@@ -52,6 +53,7 @@ function AppContent() {
           }
         />
       </Routes>
+      <Footer />
     </div>
   );
 }
